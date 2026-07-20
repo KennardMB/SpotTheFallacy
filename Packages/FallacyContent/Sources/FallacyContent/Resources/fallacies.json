@@ -1,0 +1,212 @@
+[
+  {
+    "id": "ad-hominem",
+    "name": "Ad hominem",
+    "track": "A",
+    "short_definition": "Attacking the person making an argument instead of the argument itself.",
+    "how_to_spot": "The response targets who said it — their character, background, or motives — while the actual claim goes unanswered.",
+    "example": "Don't listen to his parking proposal. The man puts pineapple on pizza.",
+    "not_a_fallacy_when": "Credibility can matter: pointing out that a witness has lied before is relevant to how much you trust their testimony. It just can't refute a specific argument by itself.",
+    "theory_blurb": "Latin for 'to the person', one of the oldest named fallacies. It works because discrediting a speaker feels like discrediting their claim — but arguments stand or fall on their own."
+  },
+  {
+    "id": "straw-man",
+    "name": "Straw man",
+    "track": "A",
+    "short_definition": "Replacing someone's actual position with a distorted, easier-to-attack version.",
+    "how_to_spot": "The restated position sounds more extreme than what was actually said. Watch for 'so you're saying…' and 'apparently they want…'.",
+    "example": "'I'd like us to eat out a little less.' — 'Oh, so food should bring us no joy at all?'",
+    "not_a_fallacy_when": "Summarizing someone's view in fewer words is fine when they'd agree with the summary. The test: would the person say 'yes, that's my position'?",
+    "theory_blurb": "Named for attacking a scarecrow instead of a real opponent. The antidote is steel-manning: engage the strongest version of the other side's argument, not the weakest."
+  },
+  {
+    "id": "false-dilemma",
+    "name": "False dilemma",
+    "track": "A",
+    "short_definition": "Presenting only two options when more exist.",
+    "how_to_spot": "'Either… or…' framing around a question that plainly has middle ground, third options, or a whole spectrum.",
+    "example": "You're either with us 100% on this, or you're against everything we stand for.",
+    "not_a_fallacy_when": "Some choices really are binary — a light switch is on or off, a number is even or odd. The fallacy needs genuinely hidden alternatives.",
+    "theory_blurb": "Also called black-and-white thinking or a false dichotomy. Persuaders love it because once the menu is down to two items, they only have to make one of them look bad."
+  },
+  {
+    "id": "slippery-slope",
+    "name": "Slippery slope",
+    "track": "A",
+    "short_definition": "Claiming one step will inevitably cascade into extreme consequences, without justifying the chain.",
+    "how_to_spot": "A modest first step ends in catastrophe several 'and then's later, with no evidence offered for any individual link.",
+    "example": "If I let you stay up ten minutes late, next you'll never sleep again and fail out of school.",
+    "not_a_fallacy_when": "Chains of consequences can be real — if each link is argued with evidence. Predicting escalation isn't fallacious; merely asserting it is.",
+    "theory_blurb": "The error isn't predicting consequences, it's treating a chain of maybes as a certainty. Every link in the chain has to carry its own burden of proof."
+  },
+  {
+    "id": "appeal-to-authority",
+    "name": "Appeal to authority",
+    "track": "A",
+    "short_definition": "Treating a claim as true because an authority figure said it — when the authority isn't a relevant expert.",
+    "how_to_spot": "Impressive credentials that don't match the claim: an actor on medicine, an economist on skincare, a lab coat on TV.",
+    "example": "A famous quarterback says this insurance is the smartest choice. Must be true — he's famous!",
+    "not_a_fallacy_when": "Citing relevant expert consensus is how rational people use testimony — a public health agency on vaccines, a structural engineer on bridge safety. The expertise just has to match the claim.",
+    "theory_blurb": "Philosophers call the legitimate version 'epistemic deference'. The fallacy is borrowed credibility: authority in one field transferred to another, where it proves nothing."
+  },
+  {
+    "id": "appeal-to-popularity",
+    "name": "Appeal to popularity",
+    "track": "A",
+    "short_definition": "Treating a claim as true or good because many people believe or do it.",
+    "how_to_spot": "Headcounts offered as evidence: 'everyone knows', 'millions sold', 'the most talked-about'.",
+    "example": "Everyone in my class believes it, so it has to be true.",
+    "not_a_fallacy_when": "Popularity is weak evidence, not zero evidence — a restaurant full of locals is a decent bet. It's fallacious when the crowd's opinion replaces the actual case.",
+    "theory_blurb": "Also called the bandwagon fallacy or argumentum ad populum. Social proof is a useful shortcut most of the time — which is exactly why manufactured popularity works so well in ads."
+  },
+  {
+    "id": "appeal-to-emotion",
+    "name": "Appeal to emotion",
+    "track": "A",
+    "short_definition": "Substituting a feeling — fear, guilt, pity, pride — for evidence that a claim is true.",
+    "how_to_spot": "You feel moved, but can't point to any actual reason that was offered. High stakes, sad music, frightened children.",
+    "example": "Buy this alarm system, or lie awake wondering what that noise downstairs was.",
+    "not_a_fallacy_when": "Emotion alongside a solid argument is just good rhetoric — a charity can show real suffering AND cite what your donation does. It's fallacious when the feeling is the whole case.",
+    "theory_blurb": "Aristotle called emotional appeal 'pathos' and considered it a legitimate pillar of persuasion. The fallacy begins where pathos substitutes for logos instead of accompanying it."
+  },
+  {
+    "id": "red-herring",
+    "name": "Red herring",
+    "track": "A",
+    "short_definition": "Derailing an argument by introducing an irrelevant but attention-grabbing topic.",
+    "how_to_spot": "The reply is interesting, maybe even true — but it doesn't answer the question that was asked.",
+    "example": "'Did you break the vase?' — 'Why does nobody in this family appreciate everything I do around here?'",
+    "not_a_fallacy_when": "Changing the subject openly ('let's table that — here's what worries me more') is honest redirection. The fallacy is a covert swap that leaves the original question seeming answered.",
+    "theory_blurb": "Named after the folk trick of dragging a smelly fish across a trail to throw hounds off a scent. Political 'pivoting' is the professionalized form."
+  },
+  {
+    "id": "tu-quoque",
+    "name": "Tu quoque",
+    "track": "A",
+    "short_definition": "Dismissing a claim because the person making it doesn't practice what they preach.",
+    "how_to_spot": "'You do it too!' or 'look who's talking' offered as if hypocrisy refuted the claim.",
+    "example": "My doctor told me to exercise more, but I saw her take the elevator — so I'm skipping the gym.",
+    "not_a_fallacy_when": "Hypocrisy is fair to point out when the argument is about the person's character or trustworthiness. It just doesn't make their claim false.",
+    "theory_blurb": "Latin for 'you too' — a special case of ad hominem. A hypocrite can still be right: the advice and the adviser are separate questions."
+  },
+  {
+    "id": "circular-reasoning",
+    "name": "Circular reasoning",
+    "track": "A",
+    "short_definition": "Using the conclusion as its own evidence — assuming the thing you're trying to prove.",
+    "how_to_spot": "Strip the argument down and the premise restates the conclusion in different words.",
+    "example": "This book is true because the book says so.",
+    "not_a_fallacy_when": "Definitions legitimately ground on themselves — 'a bachelor is unmarried' isn't an argument, it's a definition. The fallacy is circularity disguised as support.",
+    "theory_blurb": "Also 'begging the question' (petitio principii) — which originally meant this, not 'raising the question'. The tell: anyone who doubts the conclusion has been given no reason to change their mind."
+  },
+  {
+    "id": "hasty-generalization",
+    "name": "Hasty generalization",
+    "track": "A",
+    "short_definition": "Drawing a broad conclusion from a sample that's too small or unrepresentative.",
+    "how_to_spot": "One anecdote, a handful of cases, or a biased sample doing the work of a population-level claim.",
+    "example": "I met two rude people from that city, so everyone there must be rude.",
+    "not_a_fallacy_when": "Small studies are how science starts — when they're flagged as preliminary. Generalizing is fine when the sample is large and representative enough for the claim's scope.",
+    "theory_blurb": "Statisticians formalize the fix as sampling theory: sample size and selection have to match the breadth of the conclusion. Anecdotes are where questions begin, not where they end."
+  },
+  {
+    "id": "post-hoc",
+    "name": "Post hoc ergo propter hoc",
+    "track": "A",
+    "short_definition": "Assuming that because B happened after A, A caused B.",
+    "how_to_spot": "The only link offered between cause and effect is that one came first.",
+    "example": "I wore my lucky jersey and we won. The jersey did it.",
+    "not_a_fallacy_when": "Sequence plus a plausible mechanism plus ruling out other explanations is real causal reasoning — that's exactly what controlled experiments formalize.",
+    "theory_blurb": "Latin: 'after this, therefore because of it'. The seed of most superstitions — and of plenty of product testimonials and policy victory laps."
+  },
+  {
+    "id": "no-true-scotsman",
+    "name": "No true Scotsman",
+    "track": "A",
+    "short_definition": "Rescuing a generalization from counterexamples by redefining the group to exclude them.",
+    "how_to_spot": "The word 'real' or 'true' appears right as a counterexample lands: 'no real fan', 'no true patriot'.",
+    "example": "'No Scotsman puts sugar on porridge.' — 'My uncle Angus does.' — 'Then he's no TRUE Scotsman.'",
+    "not_a_fallacy_when": "Some categories have genuine membership rules — someone who eats steak weekly really isn't a vegetarian. The fallacy is moving the goalposts ad hoc to dodge evidence.",
+    "theory_blurb": "Named by philosopher Antony Flew in 1975. The move makes a claim unfalsifiable: no possible counterexample is ever allowed to count."
+  },
+  {
+    "id": "burden-of-proof",
+    "name": "Burden-of-proof shifting",
+    "track": "A",
+    "short_definition": "Demanding others disprove your claim instead of providing evidence for it.",
+    "how_to_spot": "'You can't prove it's false' offered as if that made the claim true.",
+    "example": "There's an invisible dragon in my garage. Prove me wrong.",
+    "not_a_fallacy_when": "Asking critics for counter-evidence is fair once you've made a positive case — the burden legitimately shifts back and forth as evidence accumulates.",
+    "theory_blurb": "Bertrand Russell's teapot: an undetectable teapot orbits the sun, and you can't disprove it. Whoever asserts must prove; inability to disprove is not evidence."
+  },
+  {
+    "id": "false-equivalence",
+    "name": "False equivalence",
+    "track": "A",
+    "short_definition": "Treating two things as comparable when they differ in the ways that matter.",
+    "how_to_spot": "'Both sides…' framing that flattens huge differences in scale, evidence, or reliability.",
+    "example": "You jaywalked once, so you can't criticize my bank robbery — we're both lawbreakers.",
+    "not_a_fallacy_when": "Analogies are legitimate when the compared things really are similar in the relevant respect. Comparability has to be argued, not assumed.",
+    "theory_blurb": "Thrives in news coverage as 'false balance': giving a fringe view and an expert consensus equal airtime manufactures an equivalence that the evidence doesn't support."
+  },
+  {
+    "id": "equivocation",
+    "name": "Equivocation",
+    "track": "A",
+    "short_definition": "Sliding between two meanings of the same word mid-argument.",
+    "how_to_spot": "A key word does double duty — the premise uses one sense, the conclusion another.",
+    "example": "The sign said 'fine for parking here', so I parked. It was fine!",
+    "not_a_fallacy_when": "Wordplay flagged as wordplay is a pun, not a fallacy. It's fallacious when the meaning-switch is what carries the argument's weight.",
+    "theory_blurb": "This is why careful arguers define terms up front. 'Theory' (hunch vs. tested framework) and 'natural' are the classic ambiguous carriers."
+  },
+  {
+    "id": "motte-and-bailey",
+    "name": "Motte-and-bailey",
+    "track": "A",
+    "short_definition": "Advancing a bold claim, retreating to a modest one under challenge, then reclaiming the bold one.",
+    "how_to_spot": "Under pressure the position shrinks to something obvious ('all I'm saying is…'), then quietly grows back once the pressure passes.",
+    "example": "'This diet cures disease!' — challenged — 'All I'm saying is vegetables are healthy.' — later — 'As I proved, this diet cures disease.'",
+    "not_a_fallacy_when": "Genuinely revising your claim after criticism is intellectual honesty. The fallacy is the round trip back to the bold version as if it had been defended.",
+    "theory_blurb": "Named by philosopher Nicholas Shackel after medieval castles: a defensible tower (motte) protecting desirable farmland (bailey). Two claims share one label, and the safe one absorbs all the attacks."
+  },
+  {
+    "id": "appeal-to-nature",
+    "name": "Appeal to nature",
+    "track": "A",
+    "short_definition": "Treating 'natural' as automatically good and 'artificial' as automatically bad.",
+    "how_to_spot": "The word 'natural' carrying the entire argument, with no evidence about safety or effectiveness.",
+    "example": "This tea is all-natural, so it can't hurt you. (So are hemlock and arsenic.)",
+    "not_a_fallacy_when": "Sometimes natural options are better for specific, evidenced reasons. The fallacy is when origin substitutes for the evidence.",
+    "theory_blurb": "A cousin of ethics' naturalistic fallacy (deriving 'ought' from 'is'). Nature is indifferent to us: it produces both honey and botulism."
+  },
+  {
+    "id": "genetic-fallacy",
+    "name": "Genetic fallacy",
+    "track": "A",
+    "short_definition": "Judging a claim by its origin — who said it, where it came from, or when — instead of its merits.",
+    "how_to_spot": "The rebuttal is about the source's history or vintage: 'that idea is so 1980s', 'that came from a tabloid'.",
+    "example": "You read that in a tabloid, so it's automatically false.",
+    "not_a_fallacy_when": "Source quality is legitimate for deciding what to check — an unreliable source means verify, not auto-false. Origin can lower confidence; it can't settle truth.",
+    "theory_blurb": "The umbrella over ad hominem and chronological snobbery alike. Ideas detach from their origins — chemistry grew out of alchemy."
+  },
+  {
+    "id": "sunk-cost",
+    "name": "Sunk cost fallacy",
+    "track": "C",
+    "short_definition": "Continuing something because of what you've already invested, rather than what it's worth going forward.",
+    "how_to_spot": "'We've come too far to stop now' — past costs, which no decision can recover, driving the decision.",
+    "example": "This movie is terrible, but we've watched an hour — we have to finish it.",
+    "not_a_fallacy_when": "Persistence is rational when the remaining effort is genuinely worth the expected payoff. The past investment just can't be part of that math.",
+    "theory_blurb": "A cognitive bias rooted in loss aversion (Kahneman and Tversky). The economist's rule: only future costs and benefits count — the sunk part is gone either way."
+  },
+  {
+    "id": "confirmation-bias",
+    "name": "Confirmation bias",
+    "track": "C",
+    "short_definition": "Noticing, favoring, and remembering evidence that fits what you already believe.",
+    "how_to_spot": "Hits get remembered, misses get forgotten; sources that agree with you feel more trustworthy.",
+    "example": "My horoscope said I'd face a challenge, and my printer jammed. It's always right!",
+    "not_a_fallacy_when": "Trusting well-tested beliefs isn't bias — the bias is in how you filter new evidence, not in having priors at all.",
+    "theory_blurb": "The best-documented bias in cognitive psychology, from Peter Wason's 1960 experiments onward. Antidotes: write predictions down in advance, and actively hunt for disconfirming evidence."
+  }
+]

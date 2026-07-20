@@ -1,0 +1,686 @@
+[
+  {
+    "id": "false-dilemma-t1-001",
+    "fallacy_id": "false-dilemma",
+    "track": "A",
+    "category": "Everyday conversations",
+    "tier": 1,
+    "prompt": "You're not seriously siding with him — that means you agree with EVERYTHING he's ever said!",
+    "image": null,
+    "options": [
+      { "label": "False dilemma", "correct": true },
+      { "label": "Ad hominem", "correct": false },
+      { "label": "Appeal to popularity", "correct": false },
+      { "label": "Slippery slope", "correct": false }
+    ],
+    "why": "Agreeing with one point doesn't mean agreeing with every point. The speaker collapses a whole range of positions into two extremes: total agreement or total opposition.",
+    "theory": "A false dilemma pretends only two options exist when there's a spectrum in between. Real disagreements almost always have middle ground.",
+    "source_url": null
+  },
+  {
+    "id": "tu-quoque-t1-001",
+    "fallacy_id": "tu-quoque",
+    "track": "A",
+    "category": "Everyday conversations",
+    "tier": 1,
+    "prompt": "Dad told me to stop biting my nails, but he bites his — so I don't have to listen.",
+    "image": null,
+    "options": [
+      { "label": "Tu quoque", "correct": true },
+      { "label": "Ad hominem", "correct": false },
+      { "label": "Straw man", "correct": false },
+      { "label": "Red herring", "correct": false }
+    ],
+    "why": "Dad's own nail-biting doesn't make his advice wrong. Hypocrisy is a fact about the speaker, not about the claim.",
+    "theory": "Tu quoque ('you too') deflects a point by attacking the speaker's consistency. A hypocrite can still be right.",
+    "source_url": null
+  },
+  {
+    "id": "slippery-slope-t1-001",
+    "fallacy_id": "slippery-slope",
+    "track": "A",
+    "category": "Everyday conversations",
+    "tier": 1,
+    "prompt": "If I let you skip chores today, next you'll skip school, and before long you'll be living in a cardboard box.",
+    "image": null,
+    "options": [
+      { "label": "Slippery slope", "correct": true },
+      { "label": "False dilemma", "correct": false },
+      { "label": "Post hoc ergo propter hoc", "correct": false },
+      { "label": "Straw man", "correct": false }
+    ],
+    "why": "Each step is treated as inevitable, but no reason is given why skipping chores leads anywhere near homelessness.",
+    "theory": "A slippery slope fails when the chain of 'and then' links is asserted rather than argued. Every link needs its own evidence.",
+    "source_url": null
+  },
+  {
+    "id": "appeal-to-popularity-t2-001",
+    "fallacy_id": "appeal-to-popularity",
+    "track": "A",
+    "category": "Everyday conversations",
+    "tier": 2,
+    "prompt": "Why should I bother recycling? Nobody else on our street does it either.",
+    "image": null,
+    "options": [
+      { "label": "Appeal to popularity", "correct": true },
+      { "label": "Tu quoque", "correct": false },
+      { "label": "Hasty generalization", "correct": false },
+      { "label": "Not a fallacy — valid argument", "correct": false }
+    ],
+    "why": "What the neighbors do says nothing about whether recycling is worthwhile — the argument outsources the conclusion to a headcount.",
+    "theory": "Bandwagon reasoning treats popularity as evidence. How many people do something is a fact about people, not about whether it's right.",
+    "source_url": null
+  },
+  {
+    "id": "post-hoc-t2-001",
+    "fallacy_id": "post-hoc",
+    "track": "A",
+    "category": "Everyday conversations",
+    "tier": 2,
+    "prompt": "I started wearing my lucky socks and we won three games straight. The socks are clearly working.",
+    "image": { "type": "icon", "value": "sparkles" },
+    "options": [
+      { "label": "Post hoc ergo propter hoc", "correct": true },
+      { "label": "Confirmation bias", "correct": false },
+      { "label": "Circular reasoning", "correct": false },
+      { "label": "Hasty generalization", "correct": false }
+    ],
+    "why": "The wins came after the socks, but 'after' isn't 'because'. A three-game streak has plenty of likelier explanations.",
+    "theory": "Post hoc reasoning infers cause from sequence alone. It's the seed of most superstitions.",
+    "source_url": null
+  },
+  {
+    "id": "hasty-generalization-t2-001",
+    "fallacy_id": "hasty-generalization",
+    "track": "A",
+    "category": "Everyday conversations",
+    "tier": 2,
+    "prompt": "My uncle smoked a pack a day and lived to 95, so the health warnings are clearly overblown.",
+    "image": null,
+    "options": [
+      { "label": "Hasty generalization", "correct": true },
+      { "label": "Post hoc ergo propter hoc", "correct": false },
+      { "label": "Appeal to authority", "correct": false },
+      { "label": "Tu quoque", "correct": false }
+    ],
+    "why": "One long-lived smoker is a single data point set against decades of population-level evidence.",
+    "theory": "A hasty generalization draws a broad conclusion from a tiny or unrepresentative sample. Anecdotes are where questions start, not where they end.",
+    "source_url": null
+  },
+  {
+    "id": "red-herring-t2-001",
+    "fallacy_id": "red-herring",
+    "track": "A",
+    "category": "Everyday conversations",
+    "tier": 2,
+    "prompt": "'Did you forget to pay the electric bill?' — 'You know, you've been really critical of me lately.'",
+    "image": { "type": "icon", "value": "bubble.left.and.bubble.right.fill" },
+    "options": [
+      { "label": "Red herring", "correct": true },
+      { "label": "Tu quoque", "correct": false },
+      { "label": "Appeal to emotion", "correct": false },
+      { "label": "Ad hominem", "correct": false }
+    ],
+    "why": "The reply swaps the bill question for a new grievance. The original question is left standing but forgotten.",
+    "theory": "A red herring wins by changing the subject — attention moves to the new topic and the old one quietly dies.",
+    "source_url": null
+  },
+  {
+    "id": "sunk-cost-t3-001",
+    "fallacy_id": "sunk-cost",
+    "track": "C",
+    "category": "Everyday conversations",
+    "tier": 3,
+    "prompt": "We've already spent six months on this feature — we can't stop now.",
+    "image": null,
+    "options": [
+      { "label": "Sunk cost fallacy", "correct": true },
+      { "label": "Appeal to emotion", "correct": false },
+      { "label": "False dilemma", "correct": false },
+      { "label": "Slippery slope", "correct": false }
+    ],
+    "why": "The six months are gone whether or not the project continues. Only future costs and benefits should drive the decision.",
+    "theory": "Sunk-cost reasoning honors past investment instead of expected value — a bias rooted in loss aversion (Kahneman and Tversky).",
+    "source_url": null
+  },
+  {
+    "id": "confirmation-bias-t3-001",
+    "fallacy_id": "confirmation-bias",
+    "track": "C",
+    "category": "Everyday conversations",
+    "tier": 3,
+    "prompt": "'I knew the stock would crash — I just had a feeling.' (said only after it crashed)",
+    "image": { "type": "icon", "value": "chart.line.downtrend.xyaxis" },
+    "options": [
+      { "label": "Confirmation bias", "correct": true },
+      { "label": "Post hoc ergo propter hoc", "correct": false },
+      { "label": "Appeal to authority", "correct": false },
+      { "label": "Sunk cost fallacy", "correct": false }
+    ],
+    "why": "Vague feelings get remembered as predictions only when they come true. The misses are quietly forgotten.",
+    "theory": "Confirmation bias filters memory and attention toward evidence that fits. Writing predictions down before the outcome is the honest test.",
+    "source_url": null
+  },
+  {
+    "id": "straw-man-t3-001",
+    "fallacy_id": "straw-man",
+    "track": "A",
+    "category": "Everyday conversations",
+    "tier": 3,
+    "prompt": "I said I wanted to eat out less to save money. Now my roommate is telling everyone I think restaurants are a waste of money.",
+    "image": null,
+    "options": [
+      { "label": "Straw man", "correct": true },
+      { "label": "Ad hominem", "correct": false },
+      { "label": "Red herring", "correct": false },
+      { "label": "Equivocation", "correct": false }
+    ],
+    "why": "'Eat out less to save money' got inflated into 'restaurants are a waste'. The roommate is attacking a position nobody holds.",
+    "theory": "A straw man swaps a claim for a more extreme lookalike because the lookalike is easier to knock down.",
+    "source_url": null
+  },
+  {
+    "id": "ad-hominem-t1-001",
+    "fallacy_id": "ad-hominem",
+    "track": "A",
+    "category": "Debates and arguments",
+    "tier": 1,
+    "prompt": "Ignore everything he says about the budget — the guy wears socks with sandals.",
+    "image": null,
+    "options": [
+      { "label": "Ad hominem", "correct": true },
+      { "label": "Red herring", "correct": false },
+      { "label": "Genetic fallacy", "correct": false },
+      { "label": "Appeal to emotion", "correct": false }
+    ],
+    "why": "Fashion sense has nothing to do with budget math. The attack targets the person so the argument never has to be answered.",
+    "theory": "Ad hominem works because discrediting a speaker feels like discrediting their claims. Arguments stand or fall on their own.",
+    "source_url": null
+  },
+  {
+    "id": "circular-reasoning-t1-001",
+    "fallacy_id": "circular-reasoning",
+    "track": "A",
+    "category": "Debates and arguments",
+    "tier": 1,
+    "prompt": "She's the best candidate because she's clearly better than all the other candidates.",
+    "image": null,
+    "options": [
+      { "label": "Circular reasoning", "correct": true },
+      { "label": "Appeal to popularity", "correct": false },
+      { "label": "Hasty generalization", "correct": false },
+      { "label": "False dilemma", "correct": false }
+    ],
+    "why": "'Best candidate' and 'better than all the others' are the same claim in different words — the conclusion is doing double duty as its own evidence.",
+    "theory": "Circular reasoning assumes what it's trying to prove. The tell: the premise restates the conclusion instead of supporting it.",
+    "source_url": null
+  },
+  {
+    "id": "appeal-to-emotion-t1-001",
+    "fallacy_id": "appeal-to-emotion",
+    "track": "A",
+    "category": "Debates and arguments",
+    "tier": 1,
+    "prompt": "Think how disappointed this whole room will be if you vote against the proposal.",
+    "image": null,
+    "options": [
+      { "label": "Appeal to emotion", "correct": true },
+      { "label": "Appeal to popularity", "correct": false },
+      { "label": "Red herring", "correct": false },
+      { "label": "False dilemma", "correct": false }
+    ],
+    "why": "Disappointment is a feeling about the outcome, not a reason the proposal is right.",
+    "theory": "Appeals to emotion swap the feeling a conclusion produces for evidence that it's true. Feelings can accompany good arguments, but they can't replace them.",
+    "source_url": null
+  },
+  {
+    "id": "straw-man-t2-001",
+    "fallacy_id": "straw-man",
+    "track": "A",
+    "category": "Debates and arguments",
+    "tier": 2,
+    "prompt": "You think we should raise the minimum wage? So you want to bankrupt every small business in the country?",
+    "image": null,
+    "options": [
+      { "label": "Straw man", "correct": true },
+      { "label": "Slippery slope", "correct": false },
+      { "label": "False dilemma", "correct": false },
+      { "label": "Appeal to emotion", "correct": false }
+    ],
+    "why": "'Raise the minimum wage' became 'bankrupt every small business' — a distorted stand-in that's easier to attack than the actual proposal.",
+    "theory": "Refuting an exaggerated version of a claim proves nothing about the original. Engaging the strongest version — steel-manning — is the antidote.",
+    "source_url": null
+  },
+  {
+    "id": "no-true-scotsman-t2-001",
+    "fallacy_id": "no-true-scotsman",
+    "track": "A",
+    "category": "Debates and arguments",
+    "tier": 2,
+    "prompt": "No real fan of this team would ever criticize the coach.",
+    "image": null,
+    "options": [
+      { "label": "No true Scotsman", "correct": true },
+      { "label": "Ad hominem", "correct": false },
+      { "label": "Appeal to popularity", "correct": false },
+      { "label": "Genetic fallacy", "correct": false }
+    ],
+    "why": "Instead of engaging the criticism, the definition of 'real fan' is quietly rewritten to exclude anyone who disagrees.",
+    "theory": "The no-true-Scotsman move protects a generalization from counterexamples by redefining the group on the fly.",
+    "source_url": null
+  },
+  {
+    "id": "burden-of-proof-t2-001",
+    "fallacy_id": "burden-of-proof",
+    "track": "A",
+    "category": "Debates and arguments",
+    "tier": 2,
+    "prompt": "You can't prove ghosts don't exist, so believing in them is perfectly reasonable.",
+    "image": null,
+    "options": [
+      { "label": "Burden-of-proof shifting", "correct": true },
+      { "label": "Circular reasoning", "correct": false },
+      { "label": "False dilemma", "correct": false },
+      { "label": "Appeal to popularity", "correct": false }
+    ],
+    "why": "The person making the claim owes the evidence. 'You can't disprove it' is not support.",
+    "theory": "The burden of proof sits with whoever asserts something new. Inability to disprove a claim is not evidence for it.",
+    "source_url": null
+  },
+  {
+    "id": "false-equivalence-t2-001",
+    "fallacy_id": "false-equivalence",
+    "track": "A",
+    "category": "Debates and arguments",
+    "tier": 2,
+    "prompt": "One study was funded by the candy industry, the other is independent and peer-reviewed — but both sides have studies, so who's to say?",
+    "image": { "type": "icon", "value": "scalemass.fill" },
+    "options": [
+      { "label": "False equivalence", "correct": true },
+      { "label": "Appeal to authority", "correct": false },
+      { "label": "Tu quoque", "correct": false },
+      { "label": "Hasty generalization", "correct": false }
+    ],
+    "why": "Treating an industry-funded study and independent peer-reviewed work as equal weight ignores real differences in reliability.",
+    "theory": "False equivalence flattens meaningful differences into 'both sides' symmetry. Comparability has to be argued, not assumed.",
+    "source_url": null
+  },
+  {
+    "id": "ad-hominem-t3-001",
+    "fallacy_id": "ad-hominem",
+    "track": "A",
+    "category": "Debates and arguments",
+    "tier": 3,
+    "prompt": "You can't criticize my proposal on healthcare — you've never worked a day in the medical field.",
+    "image": null,
+    "options": [
+      { "label": "Ad hominem", "correct": true },
+      { "label": "Tu quoque", "correct": false },
+      { "label": "Genetic fallacy", "correct": false },
+      { "label": "Not a fallacy — valid argument", "correct": false }
+    ],
+    "why": "The criticism is dismissed because of who made it, not what it says. An outsider can still raise a valid objection.",
+    "theory": "Credentials can affect how much you trust testimony, but they can't refute a specific argument by themselves — that's the subtler form of ad hominem.",
+    "source_url": null
+  },
+  {
+    "id": "motte-and-bailey-t3-001",
+    "fallacy_id": "motte-and-bailey",
+    "track": "A",
+    "category": "Debates and arguments",
+    "tier": 3,
+    "prompt": "Challenged on 'this policy will wreck the economy', she retreats to 'all I'm saying is we should be careful' — then repeats the original claim once the challenge passes.",
+    "image": null,
+    "options": [
+      { "label": "Motte-and-bailey", "correct": true },
+      { "label": "Straw man", "correct": false },
+      { "label": "Equivocation", "correct": false },
+      { "label": "Slippery slope", "correct": false }
+    ],
+    "why": "The bold claim is swapped for a safe, obvious one under pressure, then reclaimed later as if it had been defended.",
+    "theory": "Motte-and-bailey trades on two claims sharing one label: defend the modest version (the motte), assert the extreme one (the bailey).",
+    "source_url": null
+  },
+  {
+    "id": "equivocation-t3-001",
+    "fallacy_id": "equivocation",
+    "track": "A",
+    "category": "Debates and arguments",
+    "tier": 3,
+    "prompt": "Evolution is just a theory, and a theory is basically a guess — so treat it as a guess.",
+    "image": null,
+    "options": [
+      { "label": "Equivocation", "correct": true },
+      { "label": "Genetic fallacy", "correct": false },
+      { "label": "Appeal to authority", "correct": false },
+      { "label": "Straw man", "correct": false }
+    ],
+    "why": "In science, 'theory' means a well-tested explanatory framework, not a hunch. The argument slides between the two meanings mid-sentence.",
+    "theory": "Equivocation exploits a word with two senses — one sense in the premise, another in the conclusion. Defining terms up front dissolves it.",
+    "source_url": null
+  },
+  {
+    "id": "false-dilemma-t1-002",
+    "fallacy_id": "false-dilemma",
+    "track": "A",
+    "category": "Public speeches and news",
+    "tier": 1,
+    "prompt": "Campaign rally: 'You have exactly two choices this November — vote for me, or watch this country collapse.'",
+    "image": null,
+    "options": [
+      { "label": "False dilemma", "correct": true },
+      { "label": "Appeal to emotion", "correct": false },
+      { "label": "Slippery slope", "correct": false },
+      { "label": "Ad hominem", "correct": false }
+    ],
+    "why": "Elections have many candidates, platforms, and outcomes. The speech compresses them all into 'me or ruin'.",
+    "theory": "The false dilemma is a campaign staple because urgency sells — a two-option world makes one option unthinkable, so the other wins by default.",
+    "source_url": null
+  },
+  {
+    "id": "hasty-generalization-t2-002",
+    "fallacy_id": "hasty-generalization",
+    "track": "A",
+    "category": "Public speeches and news",
+    "tier": 2,
+    "prompt": "Headline: 'Scientists PROVE chocolate boosts memory' — the study in the article tested nine college students for one week.",
+    "image": { "type": "icon", "value": "newspaper.fill" },
+    "options": [
+      { "label": "Hasty generalization", "correct": true },
+      { "label": "Post hoc ergo propter hoc", "correct": false },
+      { "label": "Appeal to authority", "correct": false },
+      { "label": "Confirmation bias", "correct": false }
+    ],
+    "why": "Nine students for one week can't support a claim about people in general — the headline turns a pilot study into a law of nature.",
+    "theory": "Small-sample studies are how science starts, not what headlines should end with. 'PROVE' plus a tiny sample is the tell.",
+    "source_url": null
+  },
+  {
+    "id": "straw-man-t2-002",
+    "fallacy_id": "straw-man",
+    "track": "A",
+    "category": "Public speeches and news",
+    "tier": 2,
+    "prompt": "'My opponents apparently want commuters stuck in traffic forever,' the minister said of critics who questioned the highway's cost.",
+    "image": null,
+    "options": [
+      { "label": "Straw man", "correct": true },
+      { "label": "Ad hominem", "correct": false },
+      { "label": "False dilemma", "correct": false },
+      { "label": "Red herring", "correct": false }
+    ],
+    "why": "Questioning the cost became 'wanting traffic forever' — the minister answers an argument nobody made.",
+    "theory": "Straw-manning thrives in press coverage because the distorted version is quotable. 'Apparently want' usually introduces the stand-in.",
+    "source_url": null
+  },
+  {
+    "id": "burden-of-proof-t3-001",
+    "fallacy_id": "burden-of-proof",
+    "track": "A",
+    "category": "Public speeches and news",
+    "tier": 3,
+    "prompt": "1950: Senator Joseph McCarthy claims 'I have here in my hand a list of 205' communists in the State Department — but never produces the list.",
+    "image": { "type": "icon", "value": "mic.fill" },
+    "options": [
+      { "label": "Burden-of-proof shifting", "correct": true },
+      { "label": "Appeal to authority", "correct": false },
+      { "label": "Hasty generalization", "correct": false },
+      { "label": "Ad hominem", "correct": false }
+    ],
+    "why": "The accusation came with no evidence — the named-but-never-shown list forced the accused to prove their innocence instead.",
+    "theory": "Whoever asserts must prove. McCarthy's unfalsifiable list is the textbook case of an accusation built to shift the burden onto its targets.",
+    "source_url": "https://en.wikipedia.org/wiki/The_Wheeling_speech"
+  },
+  {
+    "id": "appeal-to-emotion-t3-002",
+    "fallacy_id": "appeal-to-emotion",
+    "track": "A",
+    "category": "Public speeches and news",
+    "tier": 3,
+    "prompt": "2002: Making the case for war in Iraq, President Bush warns that waiting for final proof means the smoking gun 'could come in the form of a mushroom cloud'.",
+    "image": null,
+    "options": [
+      { "label": "Appeal to emotion", "correct": true },
+      { "label": "Slippery slope", "correct": false },
+      { "label": "Circular reasoning", "correct": false },
+      { "label": "Appeal to authority", "correct": false }
+    ],
+    "why": "The image of a mushroom cloud supplies terror in place of the missing evidence — the argument concedes proof is absent and substitutes fear.",
+    "theory": "Appeal to fear is emotion's sharpest form: raise the stakes high enough and demanding evidence starts to feel reckless.",
+    "source_url": "https://georgewbush-whitehouse.archives.gov/news/releases/2002/10/20021007-8.html"
+  },
+  {
+    "id": "appeal-to-emotion-t3-003",
+    "fallacy_id": "appeal-to-emotion",
+    "track": "D",
+    "category": "Public speeches and news",
+    "tier": 3,
+    "prompt": "1964: President Johnson's 'Daisy' TV ad cuts from a little girl counting flower petals to a nuclear countdown and explosion. His opponent is never even named.",
+    "image": { "type": "icon", "value": "tv.fill" },
+    "options": [
+      { "label": "Appeal to emotion", "correct": true },
+      { "label": "Ad hominem", "correct": false },
+      { "label": "Post hoc ergo propter hoc", "correct": false },
+      { "label": "False equivalence", "correct": false }
+    ],
+    "why": "The ad makes no argument at all — it attaches the fear of nuclear war to the other side's candidate, wordlessly.",
+    "theory": "Note the mirror with the 2002 example: fear of the bomb has been aimed both ways across the aisle. The technique is bipartisan — that's why it's worth learning to see.",
+    "source_url": "http://www.livingroomcandidate.org/commercials/1964"
+  },
+  {
+    "id": "appeal-to-authority-t3-002",
+    "fallacy_id": "appeal-to-authority",
+    "track": "A",
+    "category": "Public speeches and news",
+    "tier": 3,
+    "prompt": "1946: R.J. Reynolds advertises that 'More doctors smoke Camels than any other cigarette', complete with white-coated physicians in the artwork.",
+    "image": { "type": "icon", "value": "newspaper.fill" },
+    "options": [
+      { "label": "Appeal to authority", "correct": true },
+      { "label": "Appeal to nature", "correct": false },
+      { "label": "Post hoc ergo propter hoc", "correct": false },
+      { "label": "Hasty generalization", "correct": false }
+    ],
+    "why": "Doctors' smoking habits were never evidence that cigarettes are safe — the ads rented medicine's credibility just as health concerns were surfacing.",
+    "theory": "Authority transfers only when the expert speaks from real expertise, honestly. Here the 'survey' behind the claim was run by the tobacco company itself.",
+    "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1470496/"
+  },
+  {
+    "id": "genetic-fallacy-t3-001",
+    "fallacy_id": "genetic-fallacy",
+    "track": "A",
+    "category": "Public speeches and news",
+    "tier": 3,
+    "prompt": "2012 debate: Told that Russia is America's top geopolitical foe, President Obama replies: 'The 1980s are now calling to ask for their foreign policy back.'",
+    "image": null,
+    "options": [
+      { "label": "Genetic fallacy", "correct": true },
+      { "label": "Straw man", "correct": false },
+      { "label": "Tu quoque", "correct": false },
+      { "label": "Appeal to popularity", "correct": false }
+    ],
+    "why": "The claim is dismissed for sounding dated, not for being wrong — a zinger about a claim's vintage isn't a rebuttal of its content.",
+    "theory": "The genetic fallacy judges ideas by their origin or era instead of their merits. Old ideas can be right — this one aged notably well.",
+    "source_url": "https://www.presidency.ucsb.edu/documents/presidential-debate-boca-raton-florida"
+  },
+  {
+    "id": "appeal-to-authority-t1-001",
+    "fallacy_id": "appeal-to-authority",
+    "track": "A",
+    "category": "Ads and marketing",
+    "tier": 1,
+    "prompt": "A guy in a lab coat on TV says this vitamin cures colds — so it must be true.",
+    "image": { "type": "icon", "value": "testtube.2" },
+    "options": [
+      { "label": "Appeal to authority", "correct": true },
+      { "label": "Appeal to nature", "correct": false },
+      { "label": "Post hoc ergo propter hoc", "correct": false },
+      { "label": "Hasty generalization", "correct": false }
+    ],
+    "why": "The lab coat is a costume, not a credential. No expertise or evidence is actually on offer.",
+    "theory": "Appeals to authority fail when the 'authority' has no relevant expertise. The coat borrows the look of science without the substance.",
+    "source_url": null
+  },
+  {
+    "id": "appeal-to-popularity-t1-001",
+    "fallacy_id": "appeal-to-popularity",
+    "track": "A",
+    "category": "Ads and marketing",
+    "tier": 1,
+    "prompt": "Voted #1 by 10,000 happy customers — join them today!",
+    "image": { "type": "icon", "value": "person.3.fill" },
+    "options": [
+      { "label": "Appeal to popularity", "correct": true },
+      { "label": "Appeal to authority", "correct": false },
+      { "label": "Hasty generalization", "correct": false },
+      { "label": "Appeal to nature", "correct": false }
+    ],
+    "why": "Popularity measures sales, not quality. Ten thousand people can be wrong together.",
+    "theory": "Social proof persuades because the crowd is usually a decent shortcut — ads exploit the shortcut precisely because it works.",
+    "source_url": null
+  },
+  {
+    "id": "appeal-to-emotion-t1-002",
+    "fallacy_id": "appeal-to-emotion",
+    "track": "D",
+    "category": "Ads and marketing",
+    "tier": 1,
+    "prompt": "Buy this teddy bear, or this sad little puppy goes to bed hungry tonight.",
+    "image": { "type": "icon", "value": "pawprint.fill" },
+    "options": [
+      { "label": "Appeal to emotion", "correct": true },
+      { "label": "Appeal to nature", "correct": false },
+      { "label": "Slippery slope", "correct": false },
+      { "label": "Circular reasoning", "correct": false }
+    ],
+    "why": "Pure emotional blackmail — the puppy's dinner has no actual connection to the purchase.",
+    "theory": "The cartoon version makes the mechanism visible: manufacture a feeling, then attach it to the product.",
+    "source_url": null
+  },
+  {
+    "id": "appeal-to-authority-t2-001",
+    "fallacy_id": "appeal-to-authority",
+    "track": "A",
+    "category": "Ads and marketing",
+    "tier": 2,
+    "prompt": "My favorite actor uses this cream — it must actually work!",
+    "image": { "type": "icon", "value": "megaphone.fill" },
+    "options": [
+      { "label": "Appeal to authority", "correct": true },
+      { "label": "False dilemma", "correct": false },
+      { "label": "Ad hominem", "correct": false },
+      { "label": "Not a fallacy — valid argument", "correct": false }
+    ],
+    "why": "Fame in acting doesn't make someone a skincare expert. The ad borrows credibility from someone unqualified on this specific claim.",
+    "theory": "Appeal to authority only fails when the cited authority isn't actually an expert on the topic at hand — expertise has to match the claim being made.",
+    "source_url": null
+  },
+  {
+    "id": "appeal-to-nature-t2-001",
+    "fallacy_id": "appeal-to-nature",
+    "track": "A",
+    "category": "Ads and marketing",
+    "tier": 2,
+    "prompt": "Our sweetener is 100% natural — unlike those lab-made chemicals.",
+    "image": { "type": "icon", "value": "leaf.fill" },
+    "options": [
+      { "label": "Appeal to nature", "correct": true },
+      { "label": "False dilemma", "correct": false },
+      { "label": "Appeal to emotion", "correct": false },
+      { "label": "Equivocation", "correct": false }
+    ],
+    "why": "Natural origin says nothing about safety or quality. Arsenic is natural; insulin is lab-made.",
+    "theory": "The appeal to nature treats 'natural' as automatically good and 'artificial' as suspect. Nature is indifferent to our health.",
+    "source_url": null
+  },
+  {
+    "id": "false-dilemma-t2-001",
+    "fallacy_id": "false-dilemma",
+    "track": "A",
+    "category": "Ads and marketing",
+    "tier": 2,
+    "prompt": "Keep throwing money at your worn-out mattress, or finally get the sleep you deserve.",
+    "image": { "type": "icon", "value": "bed.double.fill" },
+    "options": [
+      { "label": "False dilemma", "correct": true },
+      { "label": "Appeal to emotion", "correct": false },
+      { "label": "Sunk cost fallacy", "correct": false },
+      { "label": "Appeal to popularity", "correct": false }
+    ],
+    "why": "There are more options than 'suffer' and 'buy ours' — including keeping a fine mattress or buying a different brand.",
+    "theory": "Sales copy loves two-option framing because it hides the alternative the seller fears most: not buying anything.",
+    "source_url": null
+  },
+  {
+    "id": "post-hoc-t2-002",
+    "fallacy_id": "post-hoc",
+    "track": "A",
+    "category": "Ads and marketing",
+    "tier": 2,
+    "prompt": "Since switching to this protein powder, my bench press is up 40 pounds. It works.",
+    "image": { "type": "icon", "value": "dumbbell.fill" },
+    "options": [
+      { "label": "Post hoc ergo propter hoc", "correct": true },
+      { "label": "Hasty generalization", "correct": false },
+      { "label": "Appeal to authority", "correct": false },
+      { "label": "Appeal to popularity", "correct": false }
+    ],
+    "why": "Months of training happened at the same time — the powder is taking credit for the barbell's work.",
+    "theory": "Testimonials run on post hoc logic: any improvement after the purchase gets attributed to the product.",
+    "source_url": null
+  },
+  {
+    "id": "appeal-to-authority-t3-001",
+    "fallacy_id": "appeal-to-authority",
+    "track": "A",
+    "category": "Ads and marketing",
+    "tier": 3,
+    "prompt": "An ad quotes a famous economist: 'As someone who studies decision-making for a living, I can tell you this skincare line is the smart choice.'",
+    "image": null,
+    "options": [
+      { "label": "Appeal to authority", "correct": true },
+      { "label": "Appeal to popularity", "correct": false },
+      { "label": "False equivalence", "correct": false },
+      { "label": "Equivocation", "correct": false }
+    ],
+    "why": "Real credentials, wrong field. Expertise in economics doesn't transfer to dermatology, however smart the phrasing sounds.",
+    "theory": "The subtle version cites genuine authority from an adjacent field. Always ask whether the expertise matches the specific claim being made.",
+    "source_url": null
+  },
+  {
+    "id": "appeal-to-popularity-t3-001",
+    "fallacy_id": "appeal-to-popularity",
+    "track": "D",
+    "category": "Ads and marketing",
+    "tier": 3,
+    "prompt": "The show everyone's talking about. Don't be the only one who hasn't seen it.",
+    "image": { "type": "icon", "value": "play.tv.fill" },
+    "options": [
+      { "label": "Appeal to popularity", "correct": true },
+      { "label": "Appeal to emotion", "correct": false },
+      { "label": "False dilemma", "correct": false },
+      { "label": "Appeal to authority", "correct": false }
+    ],
+    "why": "Being widely watched says nothing about whether it's good — and 'everyone's talking about it' was written by the marketing team.",
+    "theory": "Modern social proof is often manufactured. Popularity claims deserve the same scrutiny as any other evidence.",
+    "source_url": null
+  },
+  {
+    "id": "appeal-to-emotion-t3-001",
+    "fallacy_id": "appeal-to-emotion",
+    "track": "D",
+    "category": "Ads and marketing",
+    "tier": 3,
+    "prompt": "Slow piano plays over footage of a young family. 'You'd do anything for them. So why haven't you called us yet?'",
+    "image": { "type": "icon", "value": "house.fill" },
+    "options": [
+      { "label": "Appeal to emotion", "correct": true },
+      { "label": "Appeal to nature", "correct": false },
+      { "label": "False dilemma", "correct": false },
+      { "label": "Red herring", "correct": false }
+    ],
+    "why": "The ad supplies guilt in place of any information about coverage, price, or fit. The feeling does all the work.",
+    "theory": "Emotion in persuasion isn't automatically fallacious — it turns manipulative when the feeling substitutes for the missing case.",
+    "source_url": null
+  }
+]
